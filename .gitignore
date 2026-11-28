@@ -1,0 +1,17 @@
+# Local projects and files unrelated to the requirements repository
+/ConsciousChoice/
+/DungeonSettlersLiving/
+/yunluo-port/
+/midnight-loop.strudel.js
+/steamos-rufus-schema.svg
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
