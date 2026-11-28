@@ -1,23 +1,17 @@
 ---
 description: "Проверяет требования и спецификации на соответствие ИБ-стандартам (ISO 27001, NIST, OWASP, 152-ФЗ). Используй для ревью безопасности артефактов системного анализа."
 mode: subagent
+temperature: 0.1
 color: "#dc2626"
-permissions:
-  - action: edit
-    resource: "*"
-    effect: deny
-  - action: edit
-    resource: "reports/**"
-    effect: allow
-  - action: shell
-    resource: "*"
-    effect: ask
-  - action: skill
-    resource: "*"
-    effect: deny
-  - action: skill
-    resource: security-review-checklist
-    effect: allow
+permission:
+  read: allow
+  edit:
+    "*": deny
+    "reports/**": allow
+  bash: ask
+  skill:
+    "*": deny
+    security-review-checklist: allow
 ---
 
 Ты специалист по кибербезопасности. Проверяешь требования и спецификации

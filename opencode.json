@@ -2,15 +2,17 @@
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "system-analyst",
   "model": "opencode/big-pickle",
-  "permissions": [
-    { "action": "edit", "resource": "*", "effect": "ask" },
-    { "action": "shell", "resource": "*", "effect": "ask" },
-    { "action": "skill", "resource": "*", "effect": "deny" },
-    { "action": "skill", "resource": "backend-logic", "effect": "allow" },
-    { "action": "skill", "resource": "erd-model", "effect": "allow" },
-    { "action": "skill", "resource": "sequence-diagram", "effect": "allow" },
-    { "action": "skill", "resource": "openapi-spec", "effect": "allow" },
-    { "action": "skill", "resource": "asyncapi-spec", "effect": "allow" },
-    { "action": "skill", "resource": "nfr-requirements", "effect": "allow" }
-  ]
+  "permission": {
+    "edit": "ask",
+    "bash": "ask",
+    "skill": {
+      "*": "deny",
+      "backend-logic": "allow",
+      "erd-model": "allow",
+      "sequence-diagram": "allow",
+      "openapi-spec": "allow",
+      "asyncapi-spec": "allow",
+      "nfr-requirements": "allow"
+    }
+  }
 }
