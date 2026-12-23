@@ -15,3 +15,9 @@ desktop.ini
 .env
 .env.*
 !.env.example
+
+# Mods: отдельные репозитории (mods/*)
+/cat-goes-fishing-mod/
+/teardown-radio-67/
+/TrollheimGnomes-RU/
+/TrollheimGnomes-RU.zip
